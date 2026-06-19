@@ -6,10 +6,10 @@ build-backend = "setuptools.build_meta"
 name = "imagegame"
 version = "0.1.0"
 description = "A shared local utility package"
+dynamic = ["requires-python"]
 dependencies = [
-    # Add any external dependencies your files need, e.g.,
-    # "requests>=2.28.0"
-    # "numpy, scikit-image"
+    "numpy>=1.24.4",
+    "scikit-image>=0.21.0"
 ]
 
 [tool.setuptools.packages.find]
